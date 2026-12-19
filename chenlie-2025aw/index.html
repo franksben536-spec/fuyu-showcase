@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="icon" href="data:,">
-<title>陈列指引 · 2025AW</title>
+<title>陈列指引</title>
 <style>
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
   html,body{margin:0;padding:0}
@@ -19,7 +19,7 @@
       repeating-linear-gradient(90deg, transparent 0 150px, rgba(0,0,0,.55) 150px 154px, rgba(255,220,170,.08) 154px 156px, transparent 156px 310px),
       repeating-linear-gradient(90deg, rgba(255,214,160,.035) 0 2px, transparent 2px 7px, rgba(0,0,0,.14) 7px 9px, transparent 9px 22px),
       repeating-linear-gradient(0deg, rgba(255,255,255,.018) 0 1px, rgba(0,0,0,.10) 1px 2px, transparent 2px 4px),
-      linear-gradient(180deg,#3a2110 0%,#2a170b 42%,#1c0f07 78%,#120905 100%);
+      linear-gradient(180deg,#101c3a 0%,#0c152c 30%,#241407 62%,#1c0f07 82%,#120905 100%);
     background-attachment:fixed;
   }
   body::before{ /* 面料纤维噪点 + 细微色纱 */
@@ -142,6 +142,71 @@
     background:linear-gradient(90deg,#6d5024,#c8a75f,#6d5024);border-radius:7px;box-shadow:0 6px 14px rgba(0,0,0,.5)}
   @media(max-width:1180px){.sconce.left{left:-18px}.sconce.right{right:-18px}}
   @media(max-width:640px){.sconce{transform:scale(.62);top:70px}.sconce.left{left:-22px}.sconce.right{right:-22px}}
+  #addbtn{display:block;margin:0 auto 18px;padding:9px 22px;border-radius:20px;cursor:pointer;
+    background:rgba(200,167,95,.12);border:1px solid rgba(200,167,95,.55);color:#e3c67c;
+    font-size:13px;letter-spacing:.18em}
+  #addbtn:hover{background:rgba(200,167,95,.25)}
+  #upmask{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.72);display:none;
+    align-items:center;justify-content:center;padding:18px}
+  #upmask.open{display:flex}
+  #upbox{width:min(440px,94vw);background:linear-gradient(165deg,#241407,#160c05);
+    border:1px solid rgba(200,167,95,.55);border-radius:10px;padding:24px 24px 20px;color:#ede8dc;
+    box-shadow:0 30px 60px rgba(0,0,0,.7)}
+  #upbox h2{margin:0 0 4px;font-size:17px;font-weight:500;letter-spacing:.1em}
+  #upbox p{margin:0 0 14px;font-size:12px;color:#a49c8a}
+  #drop{border:1.5px dashed rgba(200,167,95,.6);border-radius:8px;padding:26px 12px;text-align:center;
+    color:#c9c2ae;font-size:13px;cursor:pointer;margin-bottom:14px}
+  #drop.over{background:rgba(200,167,95,.14);color:#fff}
+  #upbox label{display:block;font-size:12px;color:#a49c8a;margin:10px 0 4px;letter-spacing:.08em}
+  #upbox input{width:100%;padding:9px 11px;border-radius:6px;border:1px solid rgba(200,167,95,.35);
+    background:rgba(0,0,0,.35);color:#f4efe2;font-size:14px}
+  #uprow{display:flex;gap:10px;margin-top:18px}
+  #upgo{flex:1;padding:11px;border:0;border-radius:6px;cursor:pointer;font-size:14px;letter-spacing:.14em;
+    background:linear-gradient(180deg,#e3c67c,#b8933f);color:#241407;font-weight:600}
+  #upgo:disabled{opacity:.5;cursor:default}
+  #upcancel{padding:11px 18px;border-radius:6px;cursor:pointer;background:transparent;
+    border:1px solid rgba(255,255,255,.25);color:#c9c2ae;font-size:14px}
+  #upmsg{font-size:12.5px;margin-top:12px;min-height:18px;color:#e3c67c}
+  /* ---------- 顶部装饰：高端线店铺相框墙 + 水晶吊灯 ---------- */
+  .gallery-wall{position:relative;max-width:920px;margin:0 auto 16px;padding:16px 26px 12px;border-radius:6px;overflow:hidden;
+    background:
+      radial-gradient(560px 200px at 50% -40px,rgba(255,216,150,.28),transparent 65%),
+      repeating-linear-gradient(90deg,transparent 0 118px,rgba(0,0,0,.5) 118px 121px,rgba(216,178,106,.14) 121px 122px,transparent 122px 240px),
+      repeating-linear-gradient(0deg,rgba(255,255,255,.016) 0 1px,transparent 1px 3px),
+      linear-gradient(180deg,#16244a 0%,#0e1834 55%,#0a1229 100%);
+    border:8px solid #201105;outline:1px solid rgba(216,178,106,.5);outline-offset:-14px;
+    box-shadow:inset 0 0 0 2px rgba(255,226,180,.10),inset 22px 0 36px rgba(0,0,0,.5),inset -22px 0 36px rgba(0,0,0,.5),
+      inset 0 -26px 40px rgba(0,0,0,.55),0 26px 48px rgba(0,0,0,.6)}
+  .gallery-wall::before{content:"";position:absolute;left:14px;right:14px;top:14px;bottom:14px;pointer-events:none;
+    border:1px solid rgba(200,167,95,.28)}
+  .gallery-wall::after{content:"";position:absolute;left:0;right:0;bottom:0;height:10px;pointer-events:none;
+    background:linear-gradient(180deg,rgba(216,178,106,.35),#2a1609);box-shadow:0 -1px 0 rgba(255,226,180,.35)}
+  .chandelier{position:absolute;left:50%;top:0;transform:translateX(-50%);width:230px;height:104px;z-index:3;pointer-events:none;
+    filter:drop-shadow(0 6px 14px rgba(255,205,130,.35))}
+  .chandelier::before{content:"";position:absolute;left:50%;top:6px;width:340px;height:170px;transform:translateX(-50%);
+    background:radial-gradient(50% 46% at 50% 38%,rgba(255,222,160,.34),rgba(255,196,110,.10) 55%,transparent 74%)}
+  .frames{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;gap:16px;margin-top:24px}
+  .fcol{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .gframe{position:relative;background:linear-gradient(160deg,#1a2a55,#0b142e 75%);
+    border:2px solid #c8a75f;outline:1px solid rgba(200,167,95,.35);outline-offset:-6px;border-radius:2px;
+    box-shadow:0 12px 22px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,235,190,.22),inset 0 -10px 18px rgba(0,0,0,.45);
+    display:flex;align-items:center;justify-content:center}
+  .gframe::before{ /* 画框上方黄铜射灯 */
+    content:"";position:absolute;left:50%;top:-9px;width:44%;height:4px;transform:translateX(-50%);border-radius:2px;
+    background:linear-gradient(90deg,#7a5a28,#e8cd8a,#7a5a28);box-shadow:0 10px 16px 4px rgba(255,210,140,.28)}
+  .gframe svg{width:72%;height:72%}
+  .gframe.sm{width:64px;height:74px}
+  .gframe.wd{width:76px;height:56px}
+  .gframe.main{width:204px;height:100px;flex:none}
+  .gframe.main svg{width:94%;height:92%}
+  .crest{position:absolute;left:50%;bottom:12px;transform:translateX(-50%);z-index:2;color:#e3c67c;
+    font-family:Georgia,serif;font-size:10px;letter-spacing:.42em;text-indent:.42em;text-shadow:0 1px 6px rgba(0,0,0,.8)}
+  @media(max-width:860px){.fcol .gframe:nth-child(2),.fcol .gframe:nth-child(4){display:none}
+    .gframe.sm{width:60px;height:76px}.gframe.wd{width:60px;height:60px}.gframe.main{width:186px;height:96px}
+    .chandelier{width:210px}.frames{gap:12px}}
+  @media(max-width:560px){.gallery-wall{padding:16px 12px 12px;margin-bottom:12px}
+    .fcol{display:none}.gframe.main{width:min(230px,78vw);height:96px}
+    .chandelier{width:190px;height:100px}.frames{margin-top:30px}}
   footer{text-align:center;font-size:11px;color:#6f695a;letter-spacing:.34em;text-indent:.34em;margin-top:8px}
 
   /* ---------- 阅读器 ---------- */
@@ -223,19 +288,81 @@
   <header>
     <div class="plaque"><img class="logo" src="logo.png" alt="PLO·CART 保罗·盖帝"></div>
     <p class="kicker">DISPLAY GUIDE</p>
-    <h1>陈列指引 <b>· 2025AW</b></h1>
+    <h1>陈列指引</h1>
     <div class="rule"></div>
-    <p class="sub">书架上共 6 份资料，点任意一本，一页一页翻看。</p>
+    <p class="sub" id="subline">书架上共 6 份资料，点任意一本，一页一页翻看。</p>
   </header>
+
+  <div class="gallery-wall" aria-hidden="true">
+    <div class="chandelier"><svg viewBox="0 0 250 118" width="100%" height="100%">
+<defs><radialGradient id="bulb" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff6dc"/><stop offset=".55" stop-color="#ffd9a0"/><stop offset="1" stop-color="#ffd9a0" stop-opacity="0"/></radialGradient>
+<linearGradient id="brass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7a5a28"/><stop offset=".5" stop-color="#e8cd8a"/><stop offset="1" stop-color="#7a5a28"/></linearGradient></defs>
+<line x1="125" y1="0" x2="125" y2="34" stroke="url(#brass)" stroke-width="2.4"/>
+<g fill="#f7ead0"><circle cx="125" cy="8" r="2.4"/><circle cx="125" cy="16" r="2.4"/><circle cx="125" cy="24" r="2.4"/></g>
+<ellipse cx="125" cy="40" rx="13" ry="7" fill="none" stroke="url(#brass)" stroke-width="2"/>
+<g fill="none" stroke="url(#brass)" stroke-width="2.2" stroke-linecap="round">
+<path d="M125 44 Q86 58 58 48"/><path d="M125 44 Q164 58 192 48"/>
+<path d="M125 52 Q96 70 76 62"/><path d="M125 52 Q154 70 174 62"/>
+<path d="M125 40 V78"/></g>
+<g><circle cx="58" cy="38" r="15" fill="url(#bulb)"/><circle cx="192" cy="38" r="15" fill="url(#bulb)"/>
+<circle cx="76" cy="52" r="13" fill="url(#bulb)"/><circle cx="174" cy="52" r="13" fill="url(#bulb)"/>
+<circle cx="125" cy="34" r="16" fill="url(#bulb)"/></g>
+<g fill="#fff3d8" stroke="#c8a75f" stroke-width=".8">
+<path d="M50 46 L54 30 H62 L66 46 Z"/><path d="M184 46 L188 30 H196 L200 46 Z"/>
+<path d="M69 60 L72 46 H80 L83 60 Z"/><path d="M167 60 L170 46 H178 L181 60 Z"/>
+<path d="M117 40 L121 22 H129 L133 40 Z"/></g>
+<g stroke="#e9ddc2" stroke-width="1" opacity=".9">
+<path d="M66 56 V72 M86 64 V82 M106 70 V90 M125 78 V98 M144 70 V90 M164 64 V82 M184 56 V72"/></g>
+<g fill="#f7ead0"><path d="M66 72 l4 8 -4 6 -4 -6 Z"/><path d="M86 82 l4 8 -4 6 -4 -6 Z"/>
+<path d="M106 90 l4 8 -4 6 -4 -6 Z"/><path d="M125 98 l5 9 -5 7 -5 -7 Z"/>
+<path d="M144 90 l4 8 -4 6 -4 -6 Z"/><path d="M164 82 l4 8 -4 6 -4 -6 Z"/>
+<path d="M184 72 l4 8 -4 6 -4 -6 Z"/></g>
+</svg></div>
+    <div class="frames">
+      <div class="fcol">
+        <div class="gframe sm"><svg viewBox="0 0 60 70"><g fill="none" stroke="#d9bc78" stroke-width="1.7" stroke-linecap="round"><path d="M38 6 L30 20 Q18 26 14 40 L12 52 Q12 58 18 58 L26 58 Q30 58 29 52 L28 44 Q38 40 44 30 L50 44 L54 62"/><path d="M30 20 Q40 24 44 30 M22 34 Q26 32 30 34"/><circle cx="27" cy="30" r="1.6" fill="#d9bc78"/><path d="M38 6 Q44 14 44 24 M34 10 Q40 16 41 26"/></g></svg></div><div class="gframe sm"><svg viewBox="0 0 60 70"><g fill="none" stroke="#d9bc78" stroke-width="1.7" stroke-linecap="round"><path d="M18 10 H42 V26 Q42 38 30 40 Q18 38 18 26 Z"/><path d="M18 14 Q8 14 10 22 Q12 30 20 30 M42 14 Q52 14 50 22 Q48 30 40 30"/><path d="M30 40 V50 M20 58 H40 M24 50 H36 L38 58 H22 Z"/><path d="M24 18 L28 24 L32 18 L36 24" stroke-width="1.2"/></g></svg></div>
+        <div class="gframe wd"><svg viewBox="0 0 80 60"><g fill="none" stroke="#d9bc78" stroke-width="1.7" stroke-linecap="round"><path d="M10 38 Q26 22 44 24 L58 14 L66 20 L54 30 Q58 38 52 44"/><path d="M22 36 L14 50 M34 38 L34 52 M48 36 L58 48"/><circle cx="42" cy="12" r="4"/><path d="M42 16 L46 26 L54 30 M46 26 L40 34"/><path d="M6 54 H74" stroke-width="1"/></g></svg></div><div class="gframe wd"><svg viewBox="0 0 70 54"><g fill="none" stroke="#d9bc78" stroke-width="1.7"><circle cx="16" cy="27" r="9"/><circle cx="54" cy="27" r="9"/><path d="M25 27 H45 M31 20 V34 M39 20 V34" stroke-linecap="round"/><circle cx="16" cy="27" r="3"/><circle cx="54" cy="27" r="3"/></g></svg></div>
+      </div>
+      <div class="gframe main"><svg viewBox="0 0 220 112">
+<defs><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e8cd8a"/><stop offset=".55" stop-color="#b8933f"/><stop offset="1" stop-color="#e3c67c"/></linearGradient></defs>
+<text x="52" y="68" font-family="Georgia,serif" font-size="30" fill="url(#gold)">P</text>
+<text x="146" y="68" font-family="Georgia,serif" font-size="30" fill="url(#gold)">L</text>
+<g stroke="url(#gold)" stroke-width="3.6" stroke-linecap="round"><line x1="72" y1="16" x2="142" y2="88"/><line x1="148" y1="16" x2="78" y2="88"/></g>
+<g fill="url(#gold)"><rect x="132" y="84" width="26" height="8" rx="3" transform="rotate(42 145 88)"/><rect x="62" y="84" width="26" height="8" rx="3" transform="rotate(-42 75 88)"/></g>
+<ellipse cx="110" cy="26" rx="17" ry="8" fill="#101d42" stroke="#c8a75f"/>
+<path d="M96 24 Q110 8 124 24" fill="#16244a" stroke="#c8a75f"/>
+<circle cx="110" cy="92" r="7" fill="#f4efe2" stroke="#c8a75f"/>
+</svg></div>
+      <div class="fcol">
+        <div class="gframe sm"><svg viewBox="0 0 60 70"><g fill="none" stroke="#d9bc78" stroke-width="1.7"><path d="M30 6 L48 12 V34 Q48 52 30 62 Q12 52 12 34 V12 Z"/><path d="M30 12 L42 16 V33 Q42 47 30 55 Q18 47 18 33 V16 Z" stroke-width="1"/><text x="30" y="40" text-anchor="middle" font-family="Georgia,serif" font-size="15" fill="#e3c67c" stroke="none">PC</text></g></svg></div><div class="gframe sm"><svg viewBox="0 0 60 70"><g fill="none" stroke="#d9bc78" stroke-width="1.7" stroke-linecap="round"><path d="M38 6 L30 20 Q18 26 14 40 L12 52 Q12 58 18 58 L26 58 Q30 58 29 52 L28 44 Q38 40 44 30 L50 44 L54 62"/><path d="M30 20 Q40 24 44 30 M22 34 Q26 32 30 34"/><circle cx="27" cy="30" r="1.6" fill="#d9bc78"/><path d="M38 6 Q44 14 44 24 M34 10 Q40 16 41 26"/></g></svg></div>
+        <div class="gframe wd"><svg viewBox="0 0 70 54"><g fill="none" stroke="#d9bc78" stroke-width="1.7" stroke-linecap="round"><path d="M20 8 Q14 26 22 38 Q30 48 35 48 Q40 48 48 38 Q56 26 50 8"/><path d="M26 10 Q22 24 28 34 Q32 40 35 40 Q38 40 42 34 Q48 24 44 10"/><g fill="#d9bc78" stroke="none"><circle cx="21" cy="16" r="1.7"/><circle cx="23" cy="28" r="1.7"/><circle cx="29" cy="39" r="1.7"/><circle cx="49" cy="16" r="1.7"/><circle cx="47" cy="28" r="1.7"/><circle cx="41" cy="39" r="1.7"/></g></g></svg></div><div class="gframe wd"><svg viewBox="0 0 80 60"><g fill="none" stroke="#d9bc78" stroke-width="1.7" stroke-linecap="round"><path d="M10 38 Q26 22 44 24 L58 14 L66 20 L54 30 Q58 38 52 44"/><path d="M22 36 L14 50 M34 38 L34 52 M48 36 L58 48"/><circle cx="42" cy="12" r="4"/><path d="M42 16 L46 26 L54 30 M46 26 L40 34"/><path d="M6 54 H74" stroke-width="1"/></g></svg></div>
+      </div>
+    </div>
+    <div class="crest">EST · MMXXV</div>
+  </div>
 
   <div class="library">
     <div class="sconce left" aria-hidden="true"><div class="shade"></div><div class="stem"></div><div class="plate"></div><div class="arm"></div></div>
     <div class="sconce right" aria-hidden="true"><div class="shade"></div><div class="stem"></div><div class="plate"></div><div class="arm"></div></div>
-    <div class="shelf"><div class="row" id="shelf1"></div><div class="plank"></div></div>
-    <div class="shelf"><div class="row" id="shelf2"></div><div class="plank"></div></div>
+    <div id="shelves"></div>
   </div>
 
-  <footer>2025AW · 陈列部</footer>
+  <button id="addbtn" type="button" hidden>＋ 添加资料</button>
+  <footer>陈列部</footer>
+</div>
+
+<div id="upmask" role="dialog" aria-label="添加资料">
+  <div id="upbox">
+    <h2>添加资料</h2>
+    <p>拖 PDF 进来，自动生成一本书，按日期排进书架。需要上传密码。</p>
+    <div id="drop">把 PDF 拖到这里，或点这里选择文件</div>
+    <input id="upfile" type="file" accept="application/pdf,.pdf" hidden>
+    <label>标题</label><input id="uptitle" type="text" placeholder="自动取文件名，可改">
+    <label>日期（决定排序）</label><input id="update" type="date">
+    <label>上传密码</label><input id="uppass" type="password" autocomplete="current-password" placeholder="只有你知道的那个">
+    <div id="uprow"><button id="upcancel" type="button">取消</button><button id="upgo" type="button">上传上架</button></div>
+    <div id="upmsg"></div>
+  </div>
 </div>
 
 <div id="reader" role="dialog" aria-label="阅读器">
@@ -265,21 +392,101 @@
 <script>
 pdfjsLib.GlobalWorkerOptions.workerSrc="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
 var BOOKS=[
- {title:"模特使用规范 + 搭配方案",cover:"模特使用规范 + 搭配方案",sub:"2025.6.27",meta:"2025.6.27 · 16 页",pages:16,pdf:"files/05-model-guide-20250627.pdf"},
- {title:"25-AW 秋季陈列指引（第一波）",cover:"25-AW 秋季陈列指引",sub:"第一波 · 2025.8.22",meta:"2025.8.22 · 20 页",pages:20,pdf:"files/01-25AW-autumn-wave1-20250822.pdf"},
- {title:"25-AW 秋冬陈列指引（秋二波+冬一波）",cover:"25-AW 秋冬陈列指引",sub:"秋二波+冬一波 · 2025.9.1",meta:"2025.9.1 · 24 页",pages:24,pdf:"files/02-25AW-autumn2-winter1-20250901.pdf"},
- {title:"店铺陈列标准",cover:"店铺陈列标准",sub:"2025.10.10",meta:"2025.10.10 · 40 页",pages:40,pdf:"files/03-store-display-standard-20251010.pdf"},
- {title:"店铺陈列标准",cover:"店铺陈列标准",sub:"2025.11.25",meta:"2025.11.25 · 43 页",pages:43,pdf:"files/04-store-display-standard-20251125.pdf"},
+ {title:"模特使用规范 + 搭配方案",cover:"模特使用规范 + 搭配方案",date:"2025-06-27",sub:"2025.6.27",meta:"2025.6.27 · 16 页",pages:16,pdf:"files/05-model-guide-20250627.pdf"},
+ {title:"25-AW 秋季陈列指引（第一波）",cover:"25-AW 秋季陈列指引",date:"2025-08-22",sub:"第一波 · 2025.8.22",meta:"2025.8.22 · 20 页",pages:20,pdf:"files/01-25AW-autumn-wave1-20250822.pdf"},
+ {title:"25-AW 秋冬陈列指引（秋二波+冬一波）",cover:"25-AW 秋冬陈列指引",date:"2025-09-01",sub:"秋二波+冬一波 · 2025.9.1",meta:"2025.9.1 · 24 页",pages:24,pdf:"files/02-25AW-autumn2-winter1-20250901.pdf"},
+ {title:"店铺陈列标准",cover:"店铺陈列标准",date:"2025-10-10",sub:"2025.10.10",meta:"2025.10.10 · 40 页",pages:40,pdf:"files/03-store-display-standard-20251010.pdf"},
+ {title:"店铺陈列标准",cover:"店铺陈列标准",date:"2025-11-25",sub:"2025.11.25",meta:"2025.11.25 · 43 页",pages:43,pdf:"files/04-store-display-standard-20251125.pdf"},
+ {title:"2026SS 春季陈列指引",cover:"2026SS 春季陈列指引",date:"2026-01-20",sub:"2026.1.20",meta:"2026.1.20 · 23 页",pages:23,pdf:"files/07-26SS-spring-guide-20260120.pdf"},
+ {title:"2026SS 夏季（补充）陈列指引",cover:"2026SS 夏季（补充）陈列指引",date:"2026-04-28",sub:"2026.4.28",meta:"2026.4.28 · 22 页",pages:22,pdf:"files/08-26SS-summer-supplement-guide-20260428.pdf"},
+ {title:"2026AW 秋季陈列指引（秋一波）",cover:"2026AW 秋季陈列指引",date:"2026-08-10",sub:"秋一波 · 2026.8.10",meta:"2026.8.10 · 33 页",pages:33,pdf:"files/11-26AW-autumn-wave1-guide-20260810.pdf"},
+ {title:"2026AW 秋季陈列指引（秋二波）",cover:"2026AW 秋季陈列指引",date:"2026-09-15",sub:"秋二波 · 2026.9.15",meta:"2026.9.15 · 36 页",pages:36,pdf:"files/09-26AW-autumn-wave2-guide-20260915.pdf"},
+ {title:"2026AW 产品形象搭配 LOOK",cover:"2026AW 产品形象搭配 LOOK",date:"2026-09-16",sub:"2026.9.16",meta:"2026.9.16 · 24 页",pages:24,pdf:"files/10-26AW-look-20260916.pdf"},
  {title:"插花步骤说明",cover:"插花步骤说明",sub:"陈列部",meta:"1 页",pages:1,pdf:"files/06-flower-arranging-guide.pdf"}
 ];
-BOOKS.forEach(function(b,i){
-  var a=document.createElement("a");
-  a.className="book";a.href="#";a.setAttribute("aria-label",b.title);
-  a.innerHTML='<div class="cover"><div class="brand">PLO·CART</div><div class="ct">'+b.cover+
-    '</div><div class="cline"></div><div class="cs">'+b.sub+'</div></div><div class="pages"></div>'+
-    '<p class="t">'+b.title+'</p><p class="m">'+b.meta+'</p>';
-  a.addEventListener("click",function(e){e.preventDefault();openBook(i)});
-  document.getElementById(i<3?"shelf1":"shelf2").appendChild(a);
+function esc(t){return String(t==null?"":t).replace(/[&<>"']/g,function(c){
+  return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function sortBooks(){
+  BOOKS.sort(function(a,b){
+    if(!a.date&&!b.date)return 0;
+    if(!a.date)return 1;
+    if(!b.date)return -1;
+    return a.date<b.date?-1:(a.date>b.date?1:0);
+  });
+}
+function renderShelves(){
+  sortBooks();
+  var box=document.getElementById("shelves");box.innerHTML="";
+  document.getElementById("subline").textContent=
+    "书架上共 "+BOOKS.length+" 份资料，点任意一本，一页一页翻看。";
+  for(var r=0;r<BOOKS.length;r+=3){
+    var shelf=document.createElement("div");shelf.className="shelf";
+    var row=document.createElement("div");row.className="row";
+    for(var i=r;i<Math.min(r+3,BOOKS.length);i++)(function(b,idx){
+      var a=document.createElement("a");
+      a.className="book";a.href="#";a.setAttribute("aria-label",b.title);
+      a.innerHTML='<div class="cover"><div class="brand">PLO·CART</div><div class="ct">'+esc(b.cover||b.title)+
+        '</div><div class="cline"></div><div class="cs">'+esc(b.sub||"")+'</div></div><div class="pages"></div>'+
+        '<p class="t">'+esc(b.title)+'</p><p class="m">'+esc(b.meta||"")+'</p>';
+      a.addEventListener("click",function(e){e.preventDefault();openBook(idx)});
+      row.appendChild(a);
+    })(BOOKS[i],i);
+    var plank=document.createElement("div");plank.className="plank";
+    shelf.appendChild(row);shelf.appendChild(plank);box.appendChild(shelf);
+  }
+}
+renderShelves();
+/* 从云端拉上传的书，合并后按日期重排；接口没通时只显示内置 10 本 */
+fetch("/api/books").then(function(r){return r.ok?r.json():null}).then(function(d){
+  if(d&&d.books&&d.books.length){d.books.forEach(function(b){b.pages=b.pages||1});BOOKS=BOOKS.concat(d.books);renderShelves()}
+}).catch(function(){});
+/* ---------- 上传入口 ---------- */
+var upmask=document.getElementById("upmask"),drop=document.getElementById("drop"),
+    upfile=document.getElementById("upfile"),upmsg=document.getElementById("upmsg"),picked=null;
+document.getElementById("addbtn").addEventListener("click",function(){
+  upmask.classList.add("open");upmsg.textContent="";
+});
+document.getElementById("upcancel").addEventListener("click",function(){upmask.classList.remove("open")});
+upmask.addEventListener("click",function(e){if(e.target===upmask)upmask.classList.remove("open")});
+function pickFile(f){
+  if(!f)return;
+  if(!/\.pdf$/i.test(f.name)&&f.type!=="application/pdf"){upmsg.textContent="只接受 PDF 文件";return}
+  picked=f;drop.textContent=f.name+"（"+(f.size/1048576).toFixed(1)+" MB）";
+  var t=document.getElementById("uptitle");
+  if(!t.value)t.value=f.name.replace(/\.pdf$/i,"");
+  var d=document.getElementById("update"),m=f.name.match(/(20\d{2})[.\-_]?(\d{1,2})[.\-_]?(\d{1,2})/);
+  if(!d.value&&m)d.value=m[1]+"-"+("0"+m[2]).slice(-2)+"-"+("0"+m[3]).slice(-2);
+  upmsg.textContent="";
+}
+drop.addEventListener("click",function(){upfile.click()});
+upfile.addEventListener("change",function(){pickFile(upfile.files[0])});
+["dragenter","dragover"].forEach(function(ev){drop.addEventListener(ev,function(e){
+  e.preventDefault();drop.classList.add("over")})});
+["dragleave","drop"].forEach(function(ev){drop.addEventListener(ev,function(e){
+  e.preventDefault();drop.classList.remove("over")})});
+drop.addEventListener("drop",function(e){pickFile(e.dataTransfer.files[0])});
+document.getElementById("upgo").addEventListener("click",function(){
+  var btn=this;
+  if(!picked){upmsg.textContent="先选一个 PDF";return}
+  var pass=document.getElementById("uppass").value;
+  if(!pass){upmsg.textContent="填上传密码";return}
+  var fd=new FormData();
+  fd.append("file",picked);
+  fd.append("title",document.getElementById("uptitle").value.trim());
+  fd.append("date",document.getElementById("update").value);
+  btn.disabled=true;upmsg.textContent="上传中，大文件要等一会儿…";
+  fetch("/api/books",{method:"POST",headers:{"x-upload-password":pass},body:fd})
+    .then(function(r){return r.json().then(function(d){return{ok:r.ok,d:d}})})
+    .then(function(res){
+      btn.disabled=false;
+      if(!res.ok){upmsg.textContent=(res.d&&res.d.error)||"上传失败，再试一次";return}
+      res.d.book.pages=1;BOOKS.push(res.d.book);renderShelves();
+      upmask.classList.remove("open");picked=null;upfile.value="";
+      drop.textContent="把 PDF 拖到这里，或点这里选择文件";
+      document.getElementById("uptitle").value="";document.getElementById("update").value="";
+      window.scrollTo({top:document.body.scrollHeight,behavior:"smooth"});
+    })
+    .catch(function(){btn.disabled=false;upmsg.textContent="网络出错，上传没成功"});
 });
 var cur=null,page=0,pdfDoc=null,renderTask=null,loadSeq=0;
 var reader=document.getElementById("reader"),canvas=document.getElementById("pagecanvas"),
