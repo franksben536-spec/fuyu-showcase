@@ -11,20 +11,29 @@
   body{
     font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;
     color:#ede8dc;line-height:1.6;min-height:100vh;
+    /* 高级面料：深棕羊毛粗花呢，经纬细纹交织，低对比 */
     background:
-      radial-gradient(1100px 520px at 50% -180px, rgba(255,214,150,.18), transparent 62%),
-      radial-gradient(900px 700px at 85% 110%, rgba(0,0,0,.45), transparent 60%),
-      repeating-linear-gradient(180deg,rgba(255,220,180,.07) 0 2px,transparent 2px 46px,rgba(0,0,0,.55) 46px 50px),
-      linear-gradient(180deg,#6b3a22 0%,#532a17 45%,#3a1d0f 100%);
+      radial-gradient(1100px 540px at 50% -190px, rgba(255,214,150,.15), transparent 62%),
+      radial-gradient(1000px 760px at 88% 112%, rgba(0,0,0,.5), transparent 62%),
+      repeating-linear-gradient(0deg, rgba(255,226,190,.035) 0 1px, rgba(0,0,0,.14) 1px 2px, transparent 2px 4px),
+      repeating-linear-gradient(90deg, rgba(255,226,190,.028) 0 1px, rgba(0,0,0,.12) 1px 2px, transparent 2px 4px),
+      repeating-linear-gradient(45deg, rgba(255,235,205,.018) 0 1px, transparent 1px 5px),
+      repeating-linear-gradient(-45deg, rgba(0,0,0,.05) 0 1px, transparent 1px 5px),
+      linear-gradient(180deg,#5a3a26 0%,#472b1a 42%,#33200f 78%,#28180c 100%);
     background-attachment:fixed;
   }
-  body::before{ /* 细腻颗粒质感 */
-    content:"";position:fixed;inset:0;pointer-events:none;opacity:.5;mix-blend-mode:overlay;
-    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.16'/%3E%3C/svg%3E");
+  body::before{ /* 面料纤维噪点 + 细微色纱 */
+    content:"";position:fixed;inset:0;pointer-events:none;opacity:.55;mix-blend-mode:overlay;
+    background-image:
+      repeating-linear-gradient(0deg, rgba(255,255,255,.02) 0 1px, transparent 1px 3px),
+      repeating-linear-gradient(90deg, rgba(0,0,0,.05) 0 1px, transparent 1px 3px),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82 .68' numOctaves='3' seed='7'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 .92 0 0 0 0 .78 0 0 0 0 .58 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.14'/%3E%3C/svg%3E");
   }
-  body::after{ /* 顶部柔光 */
-    content:"";position:fixed;left:0;right:0;top:0;height:340px;pointer-events:none;
-    background:linear-gradient(180deg,rgba(255,240,210,.06),transparent);
+  body::after{ /* 顶部柔光 + 四周暗角，衬出面料层次 */
+    content:"";position:fixed;inset:0;pointer-events:none;
+    background:
+      linear-gradient(180deg,rgba(255,240,210,.055),transparent 340px),
+      radial-gradient(120% 90% at 50% 42%,transparent 58%,rgba(0,0,0,.34) 100%);
   }
   .wrap{position:relative;z-index:1;max-width:1020px;margin:0 auto;padding:64px 28px 84px}
 
@@ -49,7 +58,10 @@
   /* ---------- 书架 ---------- */
   .shelf{
     position:relative;margin-bottom:64px;padding:44px 40px 0;border-radius:6px;
-    background:linear-gradient(180deg,rgba(255,225,180,.07),rgba(0,0,0,.08) 55%,rgba(43,24,12,.35));
+    background:
+      repeating-linear-gradient(0deg,rgba(255,230,200,.025) 0 1px,transparent 1px 4px),
+      repeating-linear-gradient(90deg,rgba(0,0,0,.06) 0 1px,transparent 1px 4px),
+      linear-gradient(180deg,rgba(255,225,180,.06),rgba(0,0,0,.10) 55%,rgba(43,24,12,.38));
     border:1px solid rgba(200,167,95,.35);
     box-shadow:inset 0 1px 0 rgba(255,255,255,.07),inset 0 -30px 50px rgba(0,0,0,.35),0 30px 60px rgba(0,0,0,.45);
   }
