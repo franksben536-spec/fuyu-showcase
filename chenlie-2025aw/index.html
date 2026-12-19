@@ -11,15 +11,15 @@
   body{
     font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;
     color:#ede8dc;line-height:1.6;min-height:100vh;
-    /* 高级面料：深棕羊毛粗花呢，经纬细纹交织，低对比 */
+    /* 深墨绿护墙板 + 棕绿格纹面料嵌板 */
     background:
-      radial-gradient(1100px 540px at 50% -190px, rgba(255,214,150,.15), transparent 62%),
-      radial-gradient(1000px 760px at 88% 112%, rgba(0,0,0,.5), transparent 62%),
-      repeating-linear-gradient(0deg, rgba(255,226,190,.035) 0 1px, rgba(0,0,0,.14) 1px 2px, transparent 2px 4px),
-      repeating-linear-gradient(90deg, rgba(255,226,190,.028) 0 1px, rgba(0,0,0,.12) 1px 2px, transparent 2px 4px),
-      repeating-linear-gradient(45deg, rgba(255,235,205,.018) 0 1px, transparent 1px 5px),
-      repeating-linear-gradient(-45deg, rgba(0,0,0,.05) 0 1px, transparent 1px 5px),
-      linear-gradient(180deg,#5a3a26 0%,#472b1a 42%,#33200f 78%,#28180c 100%);
+      radial-gradient(900px 500px at 50% -160px, rgba(255,214,150,.14), transparent 62%),
+      repeating-linear-gradient(90deg, transparent 0 118px, rgba(0,0,0,.45) 118px 121px, rgba(255,240,210,.06) 121px 123px, transparent 123px 242px),
+      repeating-linear-gradient(90deg, rgba(122,84,44,.20) 0 26px, transparent 26px 52px, rgba(70,96,64,.18) 52px 60px, transparent 60px 104px),
+      repeating-linear-gradient(0deg, rgba(122,84,44,.16) 0 22px, transparent 22px 44px, rgba(160,130,70,.10) 44px 50px, transparent 50px 88px),
+      repeating-linear-gradient(0deg, rgba(255,226,190,.03) 0 1px, rgba(0,0,0,.12) 1px 2px, transparent 2px 4px),
+      repeating-linear-gradient(90deg, rgba(255,226,190,.025) 0 1px, rgba(0,0,0,.10) 1px 2px, transparent 2px 4px),
+      linear-gradient(180deg,#22382f 0%,#182b24 45%,#101f1a 78%,#0b1713 100%);
     background-attachment:fixed;
   }
   body::before{ /* 面料纤维噪点 + 细微色纱 */
@@ -113,6 +113,23 @@
   }
   .plank::after{content:"";position:absolute;left:0;right:0;top:3px;height:1px;
     background:linear-gradient(90deg,transparent,rgba(216,178,106,.65),transparent)}
+  .library{position:relative}
+  .sconce{position:absolute;top:120px;width:54px;height:150px;z-index:2;pointer-events:none}
+  .sconce.left{left:-78px}.sconce.right{right:-78px}
+  .sconce::before{content:"";position:absolute;left:50%;top:-46px;width:190px;height:230px;transform:translateX(-50%);
+    background:radial-gradient(50% 42% at 50% 34%,rgba(255,214,150,.42),rgba(255,190,110,.14) 52%,transparent 72%);filter:blur(2px)}
+  .shade{position:absolute;left:50%;top:0;width:42px;height:58px;transform:translateX(-50%);
+    background:linear-gradient(90deg,#d8cfba,#fff8ea 45%,#e6dcc4);
+    clip-path:polygon(18% 0,82% 0,100% 100%,0 100%);
+    box-shadow:0 8px 18px rgba(0,0,0,.45);border-radius:3px}
+  .stem{position:absolute;left:50%;top:58px;width:5px;height:52px;transform:translateX(-50%);
+    background:linear-gradient(90deg,#7a5a28,#e3c67c,#7a5a28);border-radius:3px}
+  .arm{position:absolute;left:50%;top:104px;width:34px;height:5px;transform:translateX(-50%);
+    background:linear-gradient(180deg,#e3c67c,#7a5a28);border-radius:3px}
+  .plate{position:absolute;left:50%;top:92px;width:14px;height:42px;transform:translateX(-50%);
+    background:linear-gradient(90deg,#6d5024,#c8a75f,#6d5024);border-radius:7px;box-shadow:0 6px 14px rgba(0,0,0,.5)}
+  @media(max-width:1180px){.sconce.left{left:-18px}.sconce.right{right:-18px}}
+  @media(max-width:640px){.sconce{transform:scale(.62);top:70px}.sconce.left{left:-22px}.sconce.right{right:-22px}}
   footer{text-align:center;font-size:11px;color:#6f695a;letter-spacing:.34em;text-indent:.34em;margin-top:8px}
 
   /* ---------- 阅读器 ---------- */
@@ -199,8 +216,12 @@
     <p class="sub">书架上共 6 份资料，点任意一本，一页一页翻看。</p>
   </header>
 
-  <div class="shelf"><div class="row" id="shelf1"></div><div class="plank"></div></div>
-  <div class="shelf"><div class="row" id="shelf2"></div><div class="plank"></div></div>
+  <div class="library">
+    <div class="sconce left" aria-hidden="true"><div class="shade"></div><div class="stem"></div><div class="plate"></div><div class="arm"></div></div>
+    <div class="sconce right" aria-hidden="true"><div class="shade"></div><div class="stem"></div><div class="plate"></div><div class="arm"></div></div>
+    <div class="shelf"><div class="row" id="shelf1"></div><div class="plank"></div></div>
+    <div class="shelf"><div class="row" id="shelf2"></div><div class="plank"></div></div>
+  </div>
 
   <footer>2025AW · 陈列部</footer>
 </div>
